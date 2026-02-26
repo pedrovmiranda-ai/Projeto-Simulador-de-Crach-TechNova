@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f2f5;
+}
+
+#main-container {
+    display: flex; 
+    align-items: center;
+}
+
+#badge-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#badge {
+    width: 250px;
+    height: 350px;
+    border: 2px solid #ccc; 
+    border-radius: 15px;
+    box-shadow: 10px 10px 20px rgba(0,0,0,0.2);
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.photo-placeholder {
+    width: 100px;
+    height: 100px;
+    background-color: #ddd;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+#btn-gerar {
+    padding: 10px 20px;
+    cursor: pointer;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+#btn-gerar:hover {
+    background-color: #555;
+}
